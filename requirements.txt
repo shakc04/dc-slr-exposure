@@ -1,0 +1,12 @@
+geopandas
+pyogrio
+shapely
+pyproj
+rasterio
+osmnx
+scipy
+contextily
+matplotlib
+requests
+numpy
+pandas

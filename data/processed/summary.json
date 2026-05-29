@@ -1,0 +1,42 @@
+{
+  "study_area": "SW Waterfront, Wharf, Navy Yard, Buzzard Point",
+  "mhhw_above_navd88_m": 0.541,
+  "scenarios": [
+    {
+      "scenario_m": 1,
+      "inundated_km2": 0.304,
+      "parcels_exposed": 68,
+      "assessed_value_exposed_usd": 2728617977,
+      "buildings_exposed": 21,
+      "road_km_exposed": 0.03,
+      "fire_stations": 0,
+      "hospitals": 0,
+      "schools": 0,
+      "metro_stations": 0
+    },
+    {
+      "scenario_m": 2,
+      "inundated_km2": 1.054,
+      "parcels_exposed": 127,
+      "assessed_value_exposed_usd": 3070012588,
+      "buildings_exposed": 91,
+      "road_km_exposed": 0.88,
+      "fire_stations": 0,
+      "hospitals": 0,
+      "schools": 0,
+      "metro_stations": 0
+    },
+    {
+      "scenario_m": 3,
+      "inundated_km2": 1.751,
+      "parcels_exposed": 210,
+      "assessed_value_exposed_usd": 5167523415,
+      "buildings_exposed": 164,
+      "road_km_exposed": 4.22,
+      "fire_stations": 1,
+      "hospitals": 0,
+      "schools": 0,
+      "metro_stations": 0
+    }
+  ]
+}
